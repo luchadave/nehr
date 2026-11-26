@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nehr — A lamp unto my feet</title>
+<link rel="icon" type="image/svg+xml" href="./images/favicon.svg">
+<meta name="description" content="Nehr — A lightweight, open-source Scripture reference and passage embedding library.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nehr — A lamp unto my feet">
+<meta property="og:description" content="A lightweight Scripture reference and passage embedding library. Small. Deliberate. Reproducible.">
+<meta property="og:url" content="https://davewinter.link/nehr/">
+<meta property="og:image" content="https://davewinter.link/nehr/images/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nehr — A lamp unto my feet. Psalm 119:105.">
+
+<meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #0a0a0a;
+      color: #f5f5f5;
+      font-family: Manrope, system-ui, sans-serif;
+      line-height: 1.8;
+    }
+
+    body {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2.5rem;
+    }
+
+    .tagline {
+      color: #f472b6;
+      margin-top: 4px;
+    }
+
+    .muted {
+      color: #a3a3a3;
+    }
+
+    article {
+      font-family: "Source Serif 4", Georgia, serif;
+      font-size: 1.15rem;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #262626;
+      margin: 32px 0;
+    }
+
+    footer {
+      color: #a3a3a3;
+      font-size: 0.8rem;
+    }
+
+    a {
+      color: #f472b6;
+    }
+    .brand {
+  margin: 0;
+}
+
+.brand img {
+  display: block;
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+}
+  </style>
+<link rel="stylesheet" href="./nehr.css">
+<script type="module" src="./nehr.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1 class="brand">
+  <img src="./images/logo-transparent.png" alt="Nehr">
+</h1>
+    <p class="tagline">A lamp unto my feet.</p>
+    <p class="muted">
+      A lightweight Scripture reference and passage embedding library.
+    </p>
+  </header>
+
+  <hr>
+
+  <main>
+    <article data-nehr>
+      <h2>Single references</h2>
+
+      <p>
+        Scripture reminds us that God's word is a lamp
+        for our feet and a light on our path (Psalm 119:105).
+      </p>
+
+      <h2>Verse ranges</h2>
+
+      <p>
+        Jesus invites those who are weary and burdened
+        to find rest in him (Matthew 11:28–30).
+      </p>
+
+      <h2>Multiple references</h2>
+
+      <p>
+        We are reminded of God's love in John 3:16,
+        his faithfulness in Lamentations 3:22–23,
+        and his enduring presence in Romans 8:31–39.
+      </p>
+
+      <h2>Abbreviated references</h2>
+
+      <p>
+        Ps. 119:105, Matt. 11:28-30, Rom. 8:31-39,
+        and 1 Cor. 13:4-7.
+      </p>
+
+      <h2>Embedded passages</h2>
+
+<p>An example of a longer Scripture reading.</p>
+
+<scripture-passage ref="Romans 8:31-39"></scripture-passage>
+
+<h2>Poetic passages</h2>
+
+<p>An example of preserved poetic formatting.</p>
+
+<scripture-passage ref="Psalm 23:1-6"></scripture-passage>
+    </article>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>Small. Deliberate. Reproducible.</p>
+
+    <p>
+      Scripture provided through
+      <a href="https://api.bible">API.Bible</a>.
+    </p>
+
+    <p>
+      Christian Standard Bible® and CSB® are federally
+      registered trademarks of Holman Bible Publishers.
+      All rights reserved.
+      <a href="https://bhpublishinggroup.com">
+        bhpublishinggroup.com
+      </a>
+    </p>
+    <p>
+      Scripture views are reported through API.Bible’s
+      <a href="https://care.api.bible/article/417-understanding-fums">
+        Fair Use Management System (FUMS)
+      </a>, which helps publishers understand how their
+      content is used.
+    </p>
+  </footer>
+
+</body>
+</html>

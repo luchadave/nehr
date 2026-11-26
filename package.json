@@ -1,0 +1,21 @@
+{
+  "name": "nehr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A lightweight Scripture reference and passage embedding library.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "bible",
+    "scripture",
+    "scripture-references",
+    "api-bible"
+  ]
+}
